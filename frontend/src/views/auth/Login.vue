@@ -5,9 +5,9 @@
       <!-- 系统Logo和标题 -->
       <div class="login-header">
         <div class="logo">
-          <img src="@/assets/img/weknora.png" alt="WeKnora" class="logo-img" />
+          <img src="@/assets/img/logo_cicotitd.png" alt="浙江科教集团" class="logo-img" />
         </div>
-        <p class="login-subtitle">基于大模型的文档理解与语义检索框架</p>
+        <p class="login-subtitle">浙江科教集团企业知识库</p>
       </div>
 
       <div class="login-form">
@@ -368,7 +368,7 @@ onMounted(() => {
     .logo-img {
       width: 180px;
       height: auto;
-      border-radius: 12px;
+      // border-radius: 12px;
     }
   }
 
